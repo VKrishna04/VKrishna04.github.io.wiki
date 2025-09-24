@@ -194,8 +194,8 @@ All configuration is managed under the `contact` key in your `settings.json` fil
 
 ┌─────────────────────────────────────────┐
 │         Contact Information             │
-│ ✉️  Email [Copy] 📞 Phone [Copy]       │
-│ 📍 Location                            │
+│ ✉️  Email [Copy] 📞 Phone [Copy]        │
+│ 📍 Location                             │
 └─────────────────────────────────────────┘
 
 ┌─────────────────────────────────────────┐
@@ -216,7 +216,7 @@ All configuration is managed under the `contact` key in your `settings.json` fil
 
 ┌─────────────────────────────────────────┐
 │              Quick Actions              │
-│ ✉️ Send Email   📅 Schedule Meeting    │
+│ ✉️ Send Email   📅 Schedule Meeting     │
 └─────────────────────────────────────────┘
 
 ┌─────────────────────────────────────────┐
