@@ -188,8 +188,8 @@ All configuration is managed under the `contact` key in your `settings.json` fil
 └─────────────────────────────────────────┘
 
 ┌──────────────┬──────────────┬──────────────┐
-│ 🟢 Available │ ⏰ Responds  │ 🌍 Timezone   │
-│ for projects │ within 24hrs │ Asia/Kolkata  │
+│ 🟢 Available │ ⏰ Responds  │ 🌍 Timezone  │
+│ for projects │ within 24hrs │ Asia/Kolkata │
 └──────────────┴──────────────┴──────────────┘
 
 ┌─────────────────────────────────────────┐
@@ -200,18 +200,18 @@ All configuration is managed under the `contact` key in your `settings.json` fil
 
 ┌─────────────────────────────────────────┐
 │        Connect With Me                  │
-│ 🐙 GitHub - Check out my repositories  │
-│ 💼 LinkedIn - Connect professionally   │
+│ 🐙 GitHub - Check out my repositories   │
+│ 💼 LinkedIn - Connect professionally    │
 └─────────────────────────────────────────┘
 
 ┌─────────────────────────────────────────┐
 │        What I'm Working On              │
-│ Building AI-powered web applications   │
+│ Building AI-powered web applications    │
 │                                         │
 │        Open to Collaborate On           │
-│ ✅ Full-stack applications             │
-│ ✅ AI/ML integration projects          │
-│ ✅ Open source contributions           │
+│ ✅ Full-stack applications              │
+│ ✅ AI/ML integration projects           │
+│ ✅ Open source contributions            │
 └─────────────────────────────────────────┘
 
 ┌─────────────────────────────────────────┐
@@ -222,7 +222,7 @@ All configuration is managed under the `contact` key in your `settings.json` fil
 ┌─────────────────────────────────────────┐
 │    Frequently Asked Questions           │
 │ Q: What's your response time?           │
-│ A: Usually within 24 hours...          │
+│ A: Usually within 24 hours...           │
 └─────────────────────────────────────────┘
 ```
 
